@@ -57,7 +57,7 @@
 | 8.0 | Latest | .NET 8; .NET 6; .NET Standard 2.0; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 | 1.0 | Latest | .NET 8; .NET 7; .NET 6; .NET Framework 4.8; .NET Framework 4.6.2; .NET Framework 4.6.1 |
 
-### Inherit
+### Succeed from
 
 - Trivial.Mime [![Trivial.Mime NuGet package](https://img.shields.io/nuget/v/Trivial.Mime.svg)](https://www.nuget.org/packages/Trivial.Mime)
 
